@@ -1,0 +1,1 @@
+PASS: servidor Streamlit local HTTP 200 /_stcore/health

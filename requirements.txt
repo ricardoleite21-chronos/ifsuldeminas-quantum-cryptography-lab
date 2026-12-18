@@ -1,0 +1,6 @@
+qiskit==2.2.3
+qiskit-aer==0.17.2
+numpy==2.2.6
+pandas==2.2.3
+streamlit==1.55.0
+plotly==6.5.2

@@ -1,0 +1,51 @@
+All checks passed!
+{
+  "engine": "Qiskit Aer local",
+  "python": "3.12.16",
+  "qiskit": "2.2.3",
+  "qiskit_aer": "0.17.2",
+  "seed": 42,
+  "experiments": 7,
+  "shots_per_experiment": 2048,
+  "bb84_scenarios": 10,
+  "rounds_per_scenario": 4096,
+  "total_bb84_rounds": 40960,
+  "data_sha256": {
+    "bb84_scenarios.csv": "0fe03438920111068e4df09c9606cb107a2e0ddd16f96feae8b956728e540de7",
+    "circuit_counts.csv": "fbba83f10509234fb01b053eadca03a0f75893d2ce5e66066613a835908e4f44",
+    "circuits.json": "2f271c661c5863b841b8059ce592573d11de5fa9582b38c7065c737bf4926245"
+  }
+}
+MATCH bb84_scenarios.csv
+MATCH circuit_counts.csv
+MATCH circuits.json
+PASS: hashes of all numerical reports match
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.0.2, pluggy-1.7.0
+rootdir: <project-root>
+configfile: pyproject.toml
+testpaths: tests
+plugins: platformdirs-4.16.0, cov-7.0.0, anyio-4.14.2
+collected 42 items
+
+tests/test_bb84.py ..................                                    [ 42%]
+tests/test_circuits.py ....................                              [ 90%]
+tests/test_dashboard.py ..                                               [ 95%]
+tests/test_report.py ..                                                  [100%]
+
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.16-final-0 _______________
+
+Name                          Stmts   Miss  Cover   Missing
+-----------------------------------------------------------
+app.py                           98      0   100%
+src/quantum_lab/__init__.py       1      0   100%
+src/quantum_lab/bb84.py          93      0   100%
+src/quantum_lab/circuits.py      54      0   100%
+src/quantum_lab/cli.py           14      1    93%   20
+src/quantum_lab/report.py        26      0   100%
+-----------------------------------------------------------
+TOTAL                           286      1    99%
+============================== 42 passed in 9.99s ==============================
+Notebook validado; modo: python
+Células de código executadas: 7

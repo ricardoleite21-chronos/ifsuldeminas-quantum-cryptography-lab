@@ -1,0 +1,17 @@
+{
+  "engine": "Qiskit Aer local",
+  "python": "3.12.16",
+  "qiskit": "2.2.3",
+  "qiskit_aer": "0.17.2",
+  "seed": 42,
+  "experiments": 7,
+  "shots_per_experiment": 2048,
+  "bb84_scenarios": 10,
+  "rounds_per_scenario": 4096,
+  "total_bb84_rounds": 40960,
+  "data_sha256": {
+    "bb84_scenarios.csv": "0fe03438920111068e4df09c9606cb107a2e0ddd16f96feae8b956728e540de7",
+    "circuit_counts.csv": "fbba83f10509234fb01b053eadca03a0f75893d2ce5e66066613a835908e4f44",
+    "circuits.json": "2f271c661c5863b841b8059ce592573d11de5fa9582b38c7065c737bf4926245"
+  }
+}

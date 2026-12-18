@@ -1,0 +1,114 @@
+[
+  {
+    "experiment": "zero",
+    "qubits": 1,
+    "shots": 2048,
+    "seed": 42,
+    "engine": "aer_simulator",
+    "counts": {
+      "0": 2048
+    },
+    "exact_probabilities": {
+      "0": 1.0
+    },
+    "total_variation_distance": 0.0
+  },
+  {
+    "experiment": "x",
+    "qubits": 1,
+    "shots": 2048,
+    "seed": 42,
+    "engine": "aer_simulator",
+    "counts": {
+      "1": 2048
+    },
+    "exact_probabilities": {
+      "1": 1.0
+    },
+    "total_variation_distance": 0.0
+  },
+  {
+    "experiment": "superposition",
+    "qubits": 1,
+    "shots": 2048,
+    "seed": 42,
+    "engine": "aer_simulator",
+    "counts": {
+      "0": 1036,
+      "1": 1012
+    },
+    "exact_probabilities": {
+      "0": 0.4999999999999999,
+      "1": 0.4999999999999999
+    },
+    "total_variation_distance": 0.005859375
+  },
+  {
+    "experiment": "phase",
+    "qubits": 1,
+    "shots": 2048,
+    "seed": 42,
+    "engine": "aer_simulator",
+    "counts": {
+      "0": 1036,
+      "1": 1012
+    },
+    "exact_probabilities": {
+      "0": 0.4999999999999999,
+      "1": 0.4999999999999999
+    },
+    "total_variation_distance": 0.005859375
+  },
+  {
+    "experiment": "bell_z",
+    "qubits": 2,
+    "shots": 2048,
+    "seed": 42,
+    "engine": "aer_simulator",
+    "counts": {
+      "00": 1001,
+      "11": 1047
+    },
+    "exact_probabilities": {
+      "00": 0.4999999999999999,
+      "11": 0.4999999999999999
+    },
+    "total_variation_distance": 0.01123046875
+  },
+  {
+    "experiment": "bell_x",
+    "qubits": 2,
+    "shots": 2048,
+    "seed": 42,
+    "engine": "aer_simulator",
+    "counts": {
+      "00": 1001,
+      "01": 0,
+      "10": 0,
+      "11": 1047
+    },
+    "exact_probabilities": {
+      "00": 0.4999999999999998,
+      "01": 5.286997409534849e-34,
+      "10": 5.286997409534849e-34,
+      "11": 0.4999999999999998
+    },
+    "total_variation_distance": 0.01123046875
+  },
+  {
+    "experiment": "ghz",
+    "qubits": 3,
+    "shots": 2048,
+    "seed": 42,
+    "engine": "aer_simulator",
+    "counts": {
+      "000": 1004,
+      "111": 1044
+    },
+    "exact_probabilities": {
+      "000": 0.4999999999999999,
+      "111": 0.4999999999999999
+    },
+    "total_variation_distance": 0.009765625
+  }
+]

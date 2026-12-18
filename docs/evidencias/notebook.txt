@@ -1,0 +1,4 @@
+Notebook validado; modo: python
+Células de código executadas: 7
+
+Kernel Jupyter: tentativa local bloqueada pela abertura de sockets (kernel morreu antes de kernel_info). As células executadas diretamente em Python utilizam Qiskit Aer nativo. O workflow prevê execução Jupyter no runner hospedado.

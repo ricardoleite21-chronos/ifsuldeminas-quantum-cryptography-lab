@@ -1,0 +1,4 @@
+MATCH bb84_scenarios.csv
+MATCH circuit_counts.csv
+MATCH circuits.json
+PASS: hashes of all numerical reports match

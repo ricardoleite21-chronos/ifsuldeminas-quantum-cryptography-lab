@@ -1,0 +1,5 @@
+Cópia pública do documento: 2 páginas.
+CPF removido permanentemente em 2 ocorrências por aplicação de redaction PDF.
+Extração textual e inspeção dos streams confirmaram a ausência da sequência original.
+Página 1 renderizada e inspecionada: áreas redigidas visíveis, demais dados acadêmicos preservados.
+PDF original não integra o ZIP. Não foi consultado o SUAP com dados pessoais.

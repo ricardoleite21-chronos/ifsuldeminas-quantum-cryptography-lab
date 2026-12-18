@@ -1,0 +1,2 @@
+unable to get image 'quantum-lab-ci-dashboard': permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock: Get "http://%2Fvar%2Frun%2Fdocker.sock/v1.51/images/quantum-lab-ci-dashboard/json": dial unix /var/run/docker.sock: socket: operation not permitted
+Exit code: 1
